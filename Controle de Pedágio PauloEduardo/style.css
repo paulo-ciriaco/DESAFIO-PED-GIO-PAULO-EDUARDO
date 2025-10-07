@@ -1,0 +1,66 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(cadetblue , #06b6d4);
+    color: #fff;
+    text-align: center;
+    padding: 30px;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin: 6px 0;
+    border: none;
+    border-radius: 8px;
+    text-align: center;
+}
+
+button {
+    background: #19815f;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #059669;
+}
+
+#resultado, #relatorio {
+    margin-top: 25px;
+    text-align: left;
+    background: rgba(255,255,255,0.15);
+    padding: 15px;
+    border-radius: 10px;
+}
+.watermark {
+    position: fixed;
+    bottom: 10px;
+    right: 15px;
+    font-size: 35px;
+    color: rgba(255, 255, 255, 0.5);
+    font-style: italic;
+    pointer-events: none;
+    user-select: none;
+}
+

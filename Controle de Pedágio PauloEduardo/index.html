@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="java.js" defer></script>
+    <link rel="stylesheet"type="text/css" href="style.css"/>
+
+    <title>CONTROLE DE PEDÁGIO PAULO EDUARDO</title>
+</head>
+<body>
+    <div class="container">
+        <h1> CIRIACO CONTROLE DE PEDÁGIOS</h1>
+
+        <div class="card">
+            <h2>Registrar Veículo</h2>
+            <label>Placa do veículo:</label>
+            <input type="text" id="placa" placeholder="XYZ-9876"></br>
+
+            <label>Hora de entrada :</label>
+            <input type="time" id="horaEntrada">
+        </br>
+            <label>Hora de saída :</label>
+            <input type="time" id="horaSaida">
+
+            <button onclick="registrarVeiculo()">Concluir Transação </button>
+            <button onclick="emitirRecibo()"> Emitir Recibo</button>
+            <button onclick="cancelarRegistro()"> Cancelar</button>
+        </div>
+
+        <div class="card">
+            <h2>Fechamento de Caixa</h2>
+            <button onclick="relatorioParcial()"> Imprimir Relatório Parcial</button>
+            <button onclick="confirmarFechamento()"> Confirmar e Fechar Caixa</button>
+            <button onclick="cancelarFechamento()"> Cancelar Fechamento</button>
+        </div>
+
+        <div id="resultado"></div>
+        <div id="relatorio"></div>
+    </div>
+    <div class="watermark">Feito por PAULO EDUARDO</div>
+
+</body>
+</html>
